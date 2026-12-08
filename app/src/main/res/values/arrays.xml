@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="row_array">
+        <item>5行</item>
+        <item>8行</item>
+        <item>10行</item>
+        <item>12行</item>
+        <item>15行</item>
+    </string-array>
+    <string-array name="col_array">
+        <item>4列</item>
+        <item>6列</item>
+        <item>8列</item>
+        <item>10列</item>
+        <item>12列</item>
+    </string-array>
+</resources>

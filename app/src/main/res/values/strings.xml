@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">海量文本竖排转换器</string>
+    <string name="input_title">原始文本（支持2000+文字）：</string>
+    <string name="input_hint">请输入要转换的文本，支持大量文字...</string>
+    <string name="convert_btn">转换为竖排（左→右）</string>
+    <string name="result_title">竖排结果：</string>
+    <string name="copy_btn">复制结果</string>
+    <string name="pdf_btn">生成横向PDF</string>
+    <!-- 权限提示 -->
+    <string name="permission_title">存储权限申请</string>
+    <string name="permission_msg">需要存储权限才能生成PDF，请授予权限！\n请选择「允许管理所有文件」</string>
+    <string name="go_to_settings">去设置</string>
+    <string name="cancel">取消</string>
+    <string name="input_error">行数/列数必须是大于0的整数！</string>
+    <string name="text_empty">请输入要转换的文本！</string>
+</resources>
